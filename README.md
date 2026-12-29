@@ -1,15 +1,18 @@
-VirtualWorks Java Task 1 — Student Grade Manager
+# VirtualWorks Java Task 1 — Student Grade Manager
 
 Simple console program in Java (ITEC 1620 style) to enter student marks, calculate totals, percentages, and grades, display the topper, and search by roll number.
 
 ## Files
-- `Student.java` — stores `name`, `roll`, and 5 subject `marks`, with `total()`, `percent()`, and `grade()`.
-- `GradeManagerApp.java` — validates input, prevents duplicate roll numbers, prints the table and topper, and searches by roll number.
+
+* `Student.java` — stores `name`, `roll`, and 5 subject `marks`, with `total()`, `percent()`, and `grade()`.
+* `GradeManagerApp.java` — validates input, prevents duplicate roll numbers, prints the table and topper, and searches by roll number.
 
 ## Compile and Run
-```bash
+
 javac *.java
 java GradeManagerApp
+
+## Sample Output
 
 How many students? 2
 Roll number: R01
